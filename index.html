@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Orbit Garden</title>
+    <link rel="stylesheet" href="src/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hud" aria-label="Game stats">
+        <div>
+          <p>Score</p>
+          <strong id="score">0</strong>
+        </div>
+        <div>
+          <p>Light</p>
+          <strong id="light">0</strong>
+        </div>
+        <div>
+          <p>Health</p>
+          <strong id="health">100</strong>
+        </div>
+        <button id="restart" type="button">Restart</button>
+      </section>
+      <canvas id="game" width="960" height="620" aria-label="Orbit Garden game"></canvas>
+      <section class="controls" aria-label="Touch controls">
+        <button data-key="ArrowLeft" type="button">←</button>
+        <button data-key="ArrowUp" type="button">↑</button>
+        <button data-key="ArrowDown" type="button">↓</button>
+        <button data-key="ArrowRight" type="button">→</button>
+        <button data-key=" " type="button">Plant</button>
+      </section>
+    </main>
+    <script src="src/game.js"></script>
+  </body>
+</html>
